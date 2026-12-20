@@ -11,7 +11,9 @@ Three parts:
 3. **Delta-hedging lab.** What a hedger actually loses when rebalancing is discrete, volatility is misjudged, trading costs money, and prices jump the way real Bitcoin does.
 
 
----<img width="2139" height="1262" alt="image" src="https://github.com/user-attachments/assets/2b6c7749-cd4a-4887-ba3f-329a276d1f23" />
+![Dashboard of the BTC Options Volatility Lab](https://github.com/user-attachments/assets/2b6c7749-cd4a-4887-ba3f-329a276d1f23)
+
+---
 
 
 ## How it works
